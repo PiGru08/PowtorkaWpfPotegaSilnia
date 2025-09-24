@@ -1,0 +1,19 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="Kalkulator" Height="450" Width="800">
+    <StackPanel>
+        <Label>Podaj liczbę całkowitą:</Label>
+        <TextBox x:Name="liczba1"/>
+        <TextBlock TextWrapping="Wrap">Podaj liczbę rzeczywistą</TextBlock>
+        <TextBox x:Name="liczba2"/>
+        <TextBlock x:Name="liczba2_textblock"/>
+        <Button Click="Button_Click">Przepisz</Button>
+        <Button Click="Button_Click_Silnia">Silnia liczby całkowitej</Button>
+        <Button Click="Button_Click_Potega">Potega podstawa rzeczywista, wykladnik calkowity</Button>
+    </StackPanel>
+</Window>
